@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PharmaTrace | How It Works</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-icon">⬡</span> Pharma<span>Trace</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-works.html" class="active">How It Works</a></li>
+      <li><a href="track.html">Track Medicine</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="track.html" class="btn-primary">Verify Medicine</a>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-blob blob1"></div>
+    <span class="section-tag">THE PROCESS</span>
+    <h1>How <span>PharmaTrace</span> Works</h1>
+    <p>A transparent, step-by-step journey from drug production to patient verification — with every link in the chain secured and auditable.</p>
+  </section>
+
+  <!-- PROCESS STEPS DETAILED -->
+  <section class="section process-section">
+    <div class="process-step-row">
+      <div class="process-visual pv1">
+        <div class="pv-icon">🏭</div>
+        <div class="pv-num">STEP 01</div>
+      </div>
+      <div class="process-text">
+        <h2>Manufacturer Registers the Batch</h2>
+        <p>When a pharmaceutical company produces a new batch of medicine, they register it in PharmaTrace. Every batch receives a unique encrypted Batch ID tied to:</p>
+        <ul class="pt-list">
+          <li>✔ Drug name, composition, and dosage</li>
+          <li>✔ Manufacturing date &amp; expiry date</li>
+          <li>✔ Factory location &amp; regulatory license</li>
+          <li>✔ Quality control test results</li>
+        </ul>
+        <p>A QR code and numeric Batch ID is generated and printed on every package at this stage.</p>
+      </div>
+    </div>
+
+    <div class="process-connector">↓</div>
+
+    <div class="process-step-row reverse">
+      <div class="process-visual pv2">
+        <div class="pv-icon">🏬</div>
+        <div class="pv-num">STEP 02</div>
+      </div>
+      <div class="process-text">
+        <h2>Warehouse &amp; Distribution Logging</h2>
+        <p>As the medicines move from factory to warehouse to regional distributor, every transfer is logged in PharmaTrace:</p>
+        <ul class="pt-list">
+          <li>✔ Timestamp of each handoff</li>
+          <li>✔ GPS location of transfer</li>
+          <li>✔ Name and license of receiving party</li>
+          <li>✔ Storage temperature conditions (cold chain)</li>
+        </ul>
+        <p>Any break in the chain — missing transfer or tampered package — is automatically flagged.</p>
+      </div>
+    </div>
+
+    <div class="process-connector">↓</div>
+
+    <div class="process-step-row">
+      <div class="process-visual pv3">
+        <div class="pv-icon">🏪</div>
+        <div class="pv-num">STEP 03</div>
+      </div>
+      <div class="process-text">
+        <h2>Pharmacy Receives &amp; Scans Stock</h2>
+        <p>When a pharmacy receives a shipment, the pharmacist scans each batch into PharmaTrace using our app or web portal:</p>
+        <ul class="pt-list">
+          <li>✔ Instantly confirms supply chain is unbroken</li>
+          <li>✔ Checks batch is not recalled or expired</li>
+          <li>✔ Records shelf location for inventory</li>
+          <li>✔ Sets automatic expiry alerts</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="process-connector">↓</div>
+
+    <div class="process-step-row reverse">
+      <div class="process-visual pv4">
+        <div class="pv-icon">👨‍⚕️</div>
+        <div class="pv-num">STEP 04</div>
+      </div>
+      <div class="process-text">
+        <h2>Patient or Doctor Verifies</h2>
+        <p>At the point of care or at home, the patient or doctor can verify the medicine in seconds:</p>
+        <ul class="pt-list">
+          <li>✔ Scan QR code on package with any phone</li>
+          <li>✔ Or enter the Batch ID at track.pharmatrace.com</li>
+          <li>✔ See full supply chain history</li>
+          <li>✔ Get clear AUTHENTIC or SUSPECT result</li>
+        </ul>
+        <a href="track.html" class="btn-primary" style="margin-top:1.2rem;display:inline-block;">Try It Now →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="section tech-section">
+    <div class="section-header">
+      <span class="section-tag">TECHNOLOGY</span>
+      <h2>What Powers PharmaTrace</h2>
+      <p>Built on proven, enterprise-grade technologies for reliability and trust.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="tech-icon">🔐</div>
+        <h3>Encrypted Batch IDs</h3>
+        <p>Each batch ID uses AES-256 encryption, making it impossible to forge or duplicate without detection.</p>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">📡</div>
+        <h3>Real-Time Database</h3>
+        <p>Our distributed database logs every supply chain event in under 100ms, globally synchronized.</p>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">📱</div>
+        <h3>QR + NFC Support</h3>
+        <p>Works with QR codes and NFC chips embedded in packaging for tamper-evident verification.</p>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">☁️</div>
+        <h3>Cloud Infrastructure</h3>
+        <p>99.99% uptime on multi-region cloud hosting. Always available when patients need it most.</p>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🤖</div>
+        <h3>AI Anomaly Detection</h3>
+        <p>Machine learning models flag unusual supply chain patterns — catching counterfeit attempts before they reach patients.</p>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🔗</div>
+        <h3>Blockchain Audit Trail</h3>
+        <p>Every supply chain event is written to an immutable blockchain ledger — tamper-proof and court-admissible.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO USES IT -->
+  <section class="section who-section">
+    <div class="section-header">
+      <span class="section-tag">STAKEHOLDERS</span>
+      <h2>Who Uses PharmaTrace?</h2>
+    </div>
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="who-icon">🏭</div>
+        <h3>Manufacturers</h3>
+        <p>Register batches, issue recalls, monitor distribution, and prove compliance with regulatory bodies.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">🚚</div>
+        <h3>Distributors</h3>
+        <p>Log every shipment handoff, maintain cold chain records, and automate inventory compliance reports.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">💊</div>
+        <h3>Pharmacies</h3>
+        <p>Scan incoming stock, set expiry alerts, and give customers confidence in every product sold.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">🏥</div>
+        <h3>Hospitals</h3>
+        <p>Integrate with hospital systems to verify every drug before administration. Reduce adverse events.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">⚖️</div>
+        <h3>Regulators</h3>
+        <p>Access live dashboards, track recall compliance, and prosecute counterfeiters with blockchain evidence.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">🧑</div>
+        <h3>Patients</h3>
+        <p>Scan or search any medicine at home and know with certainty it's genuine before taking it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-blob"></div>
+    <div class="cta-content">
+      <h2>Ready to Verify a Medicine?</h2>
+      <p>Use our free verification tool — no account required for patients and pharmacists.</p>
+      <div class="cta-btns">
+        <a href="track.html" class="btn-primary btn-lg">🔍 Track a Medicine</a>
+        <a href="contact.html" class="btn-white btn-lg">Get Enterprise Access</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-icon">⬡</span> Pharma<span>Trace</span></a>
+        <p>Ensuring medicine authenticity and supply chain integrity — protecting patients worldwide.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="track.html">Track Medicine</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Compliance</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 PharmaTrace. All rights reserved. | Mini Project — HTML &amp; CSS</p>
+    </div>
+  </footer>
+
+</body>
+</html>

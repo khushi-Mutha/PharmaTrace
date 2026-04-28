@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PharmaTrace | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-icon">⬡</span> Pharma<span>Trace</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-works.html">How It Works</a></li>
+      <li><a href="track.html">Track Medicine</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="track.html" class="btn-primary">Verify Medicine</a>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="page-hero">
+    <span class="section-tag">CONTACT US</span>
+    <h1>Get in <span>Touch</span></h1>
+    <p>Report counterfeit medicines, request partnerships, or ask anything — we’re here to help.</p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+
+  <section class="section contact-section">
+    <div class="contact-grid">
+
+```
+  <!-- FORM -->
+  <div class="contact-form-wrap">
+    <h2>Send a <span>Message</span></h2>
+
+    <form onsubmit="sendMessage(event)">
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" required placeholder="Rahul" />
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" required placeholder="Sharma" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" required placeholder="you@email.com" />
+      </div>
+
+      <div class="form-group">
+        <label>Subject</label>
+        <select required>
+          <option value="">Select topic</option>
+          <option>Report Fake Medicine</option>
+          <option>Hospital Partnership</option>
+          <option>Pharmacy Integration</option>
+          <option>Technical Support</option>
+          <option>General Inquiry</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea rows="5" required placeholder="Type your message here..."></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary full-btn">Send Message →</button>
+    </form>
+  </div>
+
+  <!-- INFO -->
+  <div class="contact-info">
+    <h2>Reach <span>Us</span></h2>
+
+    <div class="info-cards">
+
+      <div class="info-card">
+        <div class="info-icon">📍</div>
+        <div>
+          <h4>Head Office</h4>
+          <p>Pune, Maharashtra<br/>India</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">📧</div>
+        <div>
+          <h4>Email</h4>
+          <p>support@pharmatrace.com</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">📞</div>
+        <div>
+          <h4>Phone</h4>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-icon">⬡</span> Pharma<span>Trace</span></a>
+        <p>Ensuring medicine authenticity and supply chain integrity — protecting patients worldwide.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="track.html">Track Medicine</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 PharmaTrace | Mini Project</p>
+    </div>
+  </footer>
+
+  <!-- SIMPLE JS -->
+
+  <script>
+    function sendMessage(e) {
+      e.preventDefault();
+      alert("✅ Message sent successfully!");
+    }
+  </script>
+
+</body>
+</html>
